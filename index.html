@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Quynh ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #641f27;
+  color: #fff0dc;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 65px 15px 35px;
+}
+
+h1 {
+  font-size: clamp(32px, 7vw, 55px);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #f2cfc1;
+  font-style: italic;
+}
+
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 20px;
+}
+
+.letter {
+  background: #f1e4d1;
+  color: #71323a;
+  padding: 35px 25px;
+  border-radius: 8px;
+  box-shadow: 0 12px 35px #2b101080;
+  margin: 25px 0;
+  line-height: 1.8;
+}
+
+.letter h2 { color: #8b343d; }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.photo-grid img {
+  width: 100%;
+  border-radius: 8px;
+  border: 3px solid #d8a6a0;
+  box-shadow: 0 8px 20px #2b101040;
+}
+
+.song {
+  background: #f1e4d1;
+  color: #71323a;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 30px 0 60px;
+}
+
+audio {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 15px;
+}
+
+button {
+  background: #8c3439;
+  color: white;
+  border: 1px solid #d8a6a0;
+  border-radius: 30px;
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.decoration {
+  position: fixed;
+  top: -60px;
+  z-index: 10;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+  }
+  100% {
+    transform: translateY(115vh) rotate(360deg);
+  }
+}
+
+footer {
+  padding: 25px;
+  color: #f2cfc1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Merry Christmas, Quynh ❤️</h1>
+  <p class="subtitle">
+    A little Christmas surprise made just for you.
+  </p>
+</header>
+
+<main>
+
+  <section class="letter">
+    <h2>A letter for my favourite person</h2>
+    <p>
+      Your handwritten letter will go here.
+      Replace this section with your letter photo!
+    </p>
+
+    <div class="photo-grid">
+      <img src="image1.jpeg" alt="Our first memory">
+      <img src="image2.jpeg" alt="Our second memory">
+      <img src="image3.jpeg" alt="Our third memory">
+    </div>
+  </section>
+
+  <section class="song">
+    <h2>A little song for you ♫</h2>
+    <p>Because you deserve your own Christmas song.</p>
+
+    <audio id="song" controls preload="metadata">
+      <source src="quyhn.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+  </section>
+
+</main>
+
+<footer>
+  Made with lots of love ❤️
+</footer>
+
+<script>
+const decorations = [
+  "🍬", "🎅", "❄️", "🍭", "🎄", "❤️"
+];
+
+for (let i = 0; i < 24; i++) {
+  const item = document.createElement("div");
+  item.className = "decoration";
+  item.textContent =
+    decorations[Math.floor(Math.random() * decorations.length)];
+
+  item.style.left = (Math.random() * 100) + "vw";
+  item.style.animationDuration =
+    (8 + Math.random() * 12) + "s";
+  item.style.animationDelay =
+    (-Math.random() * 20) + "s";
+  item.style.fontSize =
+    (18 + Math.random() * 15) + "px";
+
+  document.body.appendChild(item);
+}
+</script>
+
+</body>
+</html>
